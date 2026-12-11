@@ -1,0 +1,114 @@
+.posao-section{
+    background-color: rgba(45, 15, 20, 0.85);
+    width: 70%;
+    padding: 50px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 60px;
+    font-family: navFont, serif;
+}
+.posao-section:first-of-type{
+    margin-top: 150px;
+}
+.posao-section h1{
+    color: antiquewhite;
+    text-align: center;
+    margin-bottom: 25px;
+}
+.posao-section .section-text{
+    margin-bottom: 0;
+}
+.job-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.job-grid.benefits{
+    grid-template-columns: repeat(3, 1fr);
+}
+.job-card{
+    background-color: rgba(211, 114, 114, 0.6);
+    border-radius: 40px;
+    padding: 35px;
+    color: antiquewhite;
+    transition: transform 0.5s ease, background-color 0.5s ease;
+}
+.job-card:hover{
+    transform: scale(1.03);
+    background-color: rgba(163, 72, 72, 0.8);
+}
+.job-card h3{
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+.job-tag{
+    display: inline-block;
+    font-size: 14px;
+    padding: 4px 14px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    background-color: rgba(45, 15, 20, 0.6);
+}
+.job-card p{
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.benefits .job-card p{
+    margin-bottom: 0;
+}
+.btn{
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: #FF8C42;
+    color: #2d0f14;
+    font-family: navFont, serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.btn:hover{
+    background-color: antiquewhite;
+}
+.apply-form{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: auto;
+}
+.apply-form label{
+    color: antiquewhite;
+    margin: 15px 0 6px 0;
+}
+.apply-form input,
+.apply-form select,
+.apply-form textarea{
+    padding: 12px 18px;
+    font-family: navFont, serif;
+    font-size: 16px;
+    color: antiquewhite;
+    background-color: rgba(211, 114, 114, 0.4);
+    border: 2px solid transparent;
+    border-radius: 20px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+.apply-form select option{
+    color: #2d0f14;
+}
+.apply-form input:focus,
+.apply-form select:focus,
+.apply-form textarea:focus{
+    border-color: #FF8C42;
+}
+.apply-form textarea{
+    resize: vertical;
+}
+.apply-form .btn{
+    margin-top: 25px;
+    align-self: center;
+}

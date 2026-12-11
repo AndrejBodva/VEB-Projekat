@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEGA IT</title>
+    <link rel="stylesheet" href="/site/styles/nav.css">
+    <link rel="stylesheet" href="/site/styles/content.css">
+    <link rel="stylesheet" href="/site/styles/footer.css">
+    <link rel="stylesheet" href="/site/styles/posao.css">
+    <link rel="stylesheet" href="/site/styles/mediaSc.css">
+</head>
+<body>
+    <div class="navigation-bar">
+        <h1 id="logo">MEGA IT</h1>
+        <input type="checkbox" id="menu-check" class="menu-check" aria-label="Meni">
+        <ul id="nav-menu">
+            <li><a href="/index.html">O nama</a></li>
+            <li class="divider"></li>
+            <li><a href="/site/pages/posao.html">Posao</a></li>
+            <li class="divider"></li>
+            <li><a id="lokacija-box" href="#lokacije">Lokacije</a></li>
+            <li class="divider"></li>
+            <li><a id="kontakt-box" href="#kontakt">Kontakt</a></li>
+        </ul>
+        <label for="menu-check" class="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </div>
+
+    <div class="posao-section">
+        <h1>PRIDRUŽI SE NAJJAČEM TIMU</h1>
+        <p class="section-text">
+            Tražimo ljude koji vole da uče, da rešavaju probleme i da rade u timu.
+            Iskustvo nije obavezno, važna je volja za rad. Izaberi poziciju i prijavi se.
+        </p>
+    </div>
+
+    <h2 class="section-heading">Otvorene pozicije</h2>
+    <div class="posao-section">
+        <div class="job-grid">
+            <div class="job-card">
+                <h3>Frontend programer</h3>
+                <span class="job-tag">Sombor · Puno radno vreme</span>
+                <p>Pravićeš sajtove i aplikacije u HTML-u, CSS-u i JavaScript-u. Poznavanje React-a je prednost.</p>
+                <a href="#prijava" class="btn">Prijavi se</a>
+            </div>
+            <div class="job-card">
+                <h3>Backend programer</h3>
+                <span class="job-tag">Beograd · Puno radno vreme</span>
+                <p>Radićeš na serverima i bazama podataka koje koriste hiljade korisnika svaki dan.</p>
+                <a href="#prijava" class="btn">Prijavi se</a>
+            </div>
+            <div class="job-card">
+                <h3>UI/UX dizajner</h3>
+                <span class="job-tag">Novi Sad · Puno radno vreme</span>
+                <p>Crtaćeš izgled aplikacija i sajtova, i brinuti da su jednostavni za korišćenje.</p>
+                <a href="#prijava" class="btn">Prijavi se</a>
+            </div>
+            <div class="job-card">
+                <h3>Student na praksi</h3>
+                <span class="job-tag">Sombor · Praksa</span>
+                <p>Učiš uz naše mentore i radiš na pravim projektima. Idealno za srednjoškolce i studente.</p>
+                <a href="#prijava" class="btn">Prijavi se</a>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-heading">Zašto MEGA IT</h2>
+    <div class="posao-section">
+        <div class="job-grid benefits">
+            <div class="job-card">
+                <h3>Fleksibilno radno vreme</h3>
+                <p>Sam biraš kada počinješ, a rad od kuće je moguć dva dana u nedelji.</p>
+            </div>
+            <div class="job-card">
+                <h3>Stalno učenje</h3>
+                <p>Plaćamo kurseve, knjige i konferencije da bi napredovao.</p>
+            </div>
+            <div class="job-card">
+                <h3>Dobar tim</h3>
+                <p>Zajednički ručkovi, timski izleti i kancelarija u kojoj se rado radi.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-heading" id="prijava">Prijava za posao</h2>
+    <div class="posao-section">
+        <form class="apply-form" action="#">
+            <label for="ime">Ime i prezime</label>
+            <input type="text" id="ime" name="ime" required>
+
+            <label for="email">Email adresa</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="pozicija">Pozicija</label>
+            <select id="pozicija" name="pozicija">
+                <option>Frontend programer</option>
+                <option>Backend programer</option>
+                <option>UI/UX dizajner</option>
+                <option>Student na praksi</option>
+            </select>
+
+            <label for="poruka">Kratko o tebi</label>
+            <textarea id="poruka" name="poruka" rows="5"></textarea>
+
+            <button type="submit" class="btn">Pošalji prijavu</button>
+        </form>
+    </div>
+
+    <div class="footer" id="kontakt">
+        <div class="footer-column">
+            <h6 class="footer-header">Info</h6>
+            <ul>
+                <li>Osnovano 2026. godine</li>
+                <li>Preko 50 zaposlenih</li>
+                <li>Radno vreme: 08:00 - 16:00</li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h6 class="footer-header">Korisno</h6>
+            <ul>
+                <li><a href="index.html#o-nama">O nama</a></li>
+                <li><a href="index.html#lokacije">Lokacije</a></li>
+                <li><a href="posao.html">Slobodna radna mesta</a></li>
+            </ul>
+        </div>
+        <div class="footer-column" id="kontakt">
+            <h6 class="footer-header">Kontakt</h6>
+            <ul>
+                <li>najit@gmail.com</li>
+                <li>061 7777777</li>
+                <li>LinkedIN</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

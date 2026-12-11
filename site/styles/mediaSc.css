@@ -1,3 +1,227 @@
-@media screen and (max-width: 642px) {
+
+.menu-check {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.menu-toggle {
+    display: none;
+    position: relative;
+    width: 34px;
+    height: 28px;
+    cursor: pointer;
+}
+.menu-toggle span {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 25px;
+    background-color: antiquewhite;
+    border-radius: 3px;
+
     
+}
+@media screen and (max-width: 1024px) {
+    .navigation-bar > ul {
+        padding-right: 20px;
+        gap: 25px;
+    }
+    #logo {
+        font-size: 42px;
+    }
+
+    .image-section,
+    .card-section,
+    .posao-section {
+        width: 90%;
+        padding: 35px;
+        border-radius: 45px;
+    }
+    .card-section {
+        height: auto;
+    }
+    .card-section .cards {
+        height: auto;
+        min-height: 350px;
+        margin: 10px;
+        padding: 30px 18px;
+        border-radius: 40px;
+    }
+    .card-section .cards h3 {
+        font-size: 22px;
+    }
+    .card-section .cards p {
+        font-size: 16px;
+    }
+    .office-pic {
+        border-radius: 35px;
+    }
+
+    .job-card {
+        padding: 25px;
+        border-radius: 35px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .navigation-bar {
+        padding: 16px 20px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation-bar > ul {
+        position: absolute;
+        top: 60px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+        background-color: rgba(45, 15, 20, 0.97);
+        border-radius: 0 0 25px 25px;
+        max-height: 0;
+        overflow: hidden;
+        visibility: hidden;
+        transition: max-height 0.4s ease, visibility 0.4s;
+    }
+    .menu-check:checked ~ ul {
+        max-height: 320px;
+        visibility: visible;
+    }
+    .navigation-bar ul a {
+        display: block;
+        padding: 16px 24px;
+        font-size: 18px;
+    }
+    .divider {
+        display: none;
+    }
+    #logo {
+        font-size: 34px;
+    }
+
+    .image-section,
+    .posao-section {
+        margin-top: 110px;
+    }
+    .navigation-bar + .posao-section {
+        margin-top: 110px;
+    }
+    .image-section h1,
+    .posao-section h1 {
+        font-size: 28px;
+    }
+    .section-text {
+        font-size: 17px;
+        margin-bottom: 30px;
+    }
+    .section-heading {
+        font-size: 24px;
+        margin-top: 70px;
+        padding: 12px 35px;
+        max-width: 90%;
+    }
+
+
+    .card-section {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card-section .cards {
+        width: 100%;
+        min-height: 0;
+        margin: 10px 0;
+    }
+    .card-section .cards:hover {
+        transform: scale(1.03);
+    }
+
+
+    .job-grid,
+    .job-grid.benefits {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .job-card:hover {
+        transform: scale(1.02);
+    }
+
+
+    .footer {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 40px;
+        gap: 25px;
+        margin-top: 70px;
+    }
+    .footer-header {
+        padding-top: 0;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .navigation-bar {
+        padding: 12px 14px;
+    }
+    #logo {
+        font-size: 24px;
+    }
+
+    .image-section,
+    .card-section,
+    .posao-section {
+        width: 94%;
+        padding: 22px;
+        border-radius: 30px;
+    }
+    .image-section h1,
+    .posao-section h1 {
+        font-size: 22px;
+    }
+    .section-text {
+        font-size: 15px;
+    }
+    .section-heading {
+        font-size: 20px;
+        margin-top: 50px;
+        padding: 10px 25px;
+    }
+    .office-pic {
+        border-radius: 22px;
+    }
+    .card-section .cards {
+        padding: 25px 18px;
+        border-radius: 28px;
+    }
+    .card-section .cards h3 {
+        font-size: 20px;
+        margin-bottom: 12px;
+    }
+    .job-card {
+        padding: 22px;
+        border-radius: 28px;
+    }
+    .job-card h3 {
+        font-size: 20px;
+    }
+    .job-card p {
+        font-size: 15px;
+    }
+    .btn {
+        padding: 10px 20px;
+        font-size: 15px;
+    }
+    .apply-form input,
+    .apply-form select,
+    .apply-form textarea {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+    .footer {
+        padding: 25px;
+    }
 }
