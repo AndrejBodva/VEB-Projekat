@@ -1,4 +1,10 @@
-
+@font-face {
+    font-family: navFont;
+    src: url("/site/content/fonts/PlayfairDisplay-VariableFont_wght.ttf");
+}
+*{
+    font-family: navFont;
+}
 .image-section{
     background-color: rgba(45, 15, 20, 0.85);
     width: 70%;
